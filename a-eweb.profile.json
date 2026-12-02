@@ -1,0 +1,54 @@
+{
+  "site": "tsecretretreat",
+  "originalUrl": "https://www.tsecretretreat.com/",
+  "originalDomain": "tsecretretreat.com",
+  "siteType": "single-page",
+  "industry": "healer",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#d2a545", "#1d1d1b"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#91 Art Nouveau",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#16 3D / Spatial UI"]
+  },
+  "notes": [
+    "Cormorant Garamond is the original wordmark typeface and is used across the entire redesign.",
+    "Original prices were not published; session cards link to WhatsApp instead of inventing prices."
+  ]
+}

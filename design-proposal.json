@@ -1,0 +1,18 @@
+{
+  "site": "tsecretretreat",
+  "industry": "healer",
+  "style": {
+    "primary": "#91 Art Nouveau",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#16 3D / Spatial UI"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#d2a545", "#1d1d1b", "#f5f0e6"],
+  "hero": "asymmetric charcoal editorial split with a tall arched purification photograph and scroll-rotated halo",
+  "sections": ["split arched hero", "photo mosaic and concise sanctuary story", "interactive service switcher with spatial image tilt", "dark six-session editorial grid", "large testimonial quote carousel", "three-story journal grid with reading dialogs", "three-column contact composition", "compact footer"],
+  "motifs": ["original meditation mark", "art-nouveau arches and fine gold halo"],
+  "components": ["ServiceSwitcher", "SpatialTilt", "TestimonialCarousel", "JournalDialog", "FooterHeight"],
+  "header": "fixed ivory header, original logo left, full anchor navigation right",
+  "footer": "compact charcoal grid with original mark and contact links"
+}
